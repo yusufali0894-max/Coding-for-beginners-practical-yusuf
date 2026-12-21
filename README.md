@@ -32,3 +32,21 @@ next_year = age + 1
 ```
 
 The `int()` function converts the input text into a whole number so that Python can add 1.
+
+
+## Task 2: Learner Score Manager
+
+The file `learner_score_manager.py` is the three-learner score management assessment. It:
+
+- Collects three learner names and scores.
+- Checks that each score is between 0 and 100.
+- Stores names and scores in Python lists.
+- Uses `get_result(score)` to return Pass or Needs improvement.
+- Displays each learner's result and calculates the class average.
+- Classifies the class average as Pass or Needs improvement.
+
+Run it with:
+
+```bash
+python learner_score_manager.py
+```
