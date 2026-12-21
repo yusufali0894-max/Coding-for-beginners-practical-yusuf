@@ -66,3 +66,62 @@ Run it with:
 ```bash
 python debugging_and_correction.py
 ```
+
+
+## Task 4: Vibe Coding — Task Reminder Application
+
+**AI coding tool used:** ChatGPT (GPT-6)
+
+### Original prompt
+
+"Create a beginner-friendly Python Task Reminder application. Ask the user how many tasks they want to enter and require at least three. Store the tasks in a Python list and use a loop to display them in a numbered list. Include comments and explain the main parts of the program."
+
+### Review and explanation
+
+The program uses a list named `tasks` to store the task descriptions. A `for` loop collects the tasks and another loop, using `enumerate()`, displays each task with its number. The program is written with beginner-friendly comments.
+
+### Improvement made
+
+I added input validation. The program does not accept fewer than three tasks, non-numeric task counts, or blank task descriptions. It asks the user to enter valid information again.
+
+### Test cases and observed results
+
+**Test 1 — three tasks**
+
+Inputs:
+- Number of tasks: 3
+- Study Python
+- Complete assignment
+- Practice GitHub
+
+Observed result: The program displayed:
+1. Study Python
+2. Complete assignment
+3. Practice GitHub
+
+It then confirmed that there were 3 tasks to remember.
+
+**Test 2 — four tasks**
+
+Inputs:
+- Number of tasks: 4
+- Buy groceries
+- Attend class
+- Read notes
+- Submit project
+
+Observed result: The program displayed:
+1. Buy groceries
+2. Attend class
+3. Read notes
+4. Submit project
+
+It then confirmed that there were 4 tasks to remember.
+
+Both test runs completed successfully.
+
+### How to run
+
+```bash
+python task_reminder.py
+```
