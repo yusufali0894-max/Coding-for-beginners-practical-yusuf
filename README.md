@@ -50,3 +50,19 @@ Run it with:
 ```bash
 python learner_score_manager.py
 ```
+
+
+## Task 3: Debugging and Correction
+
+The file `debugging_and_correction.py` contains the corrected program. It:
+
+- Converts both inputs to integers before adding them.
+- Calculates the total of the two numbers.
+- Uses `==` to compare the remainder with zero.
+- Uses correct indentation and prints whether the total is even or odd.
+
+Run it with:
+
+```bash
+python debugging_and_correction.py
+```
